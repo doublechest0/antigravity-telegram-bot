@@ -1,0 +1,7 @@
+{
+  "name": "telegram-bot",
+  "displayName": "Telegram Bot",
+  "version": "1.0.0",
+  "description": "Two-way Telegram bot bridge for Antigravity with Groups/Topics, smart Markdown splitting, live Plan/Subagents progress, file transfers, and diff summaries.",
+  "logo": "assets/logo.svg"
+}

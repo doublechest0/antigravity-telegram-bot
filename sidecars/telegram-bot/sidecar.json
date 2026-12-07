@@ -1,0 +1,16 @@
+{
+  "display_name": "Telegram Bot",
+  "description": "Bridges a Telegram Bot with Antigravity conversations via agentapi and transcript_full.jsonl.",
+  "command": "python3",
+  "args": ["bot.py", "--token=${bot_token}"],
+  "restart_policy": "always",
+  "arguments": [
+    {
+      "key": "bot_token",
+      "description": "Telegram Bot Token (from @BotFather)",
+      "string_arg": {
+        "default_value": ""
+      }
+    }
+  ]
+}
